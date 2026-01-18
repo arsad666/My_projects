@@ -4,7 +4,7 @@ on:
   push:
     branches: [ My_projects ]  # Change to your default branch name
   pull_request:
-    branches: [ main ]
+    branches: [ My_Projects ]
 
 jobs:
   deploy:
